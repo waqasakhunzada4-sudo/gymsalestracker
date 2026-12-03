@@ -1,0 +1,6 @@
+{
+  "name": "Gym Sales Tracker",
+  "description": "Manage gym members, track attendance, monitor fees and payments, and keep your gym organized with Gym Sales Tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
